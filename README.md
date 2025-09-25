@@ -8,4 +8,4 @@ im just a behbeh, also the beta version is a older beta version the current webs
 
 
 
-server key: 1106699
+server hosting key: 1106699
